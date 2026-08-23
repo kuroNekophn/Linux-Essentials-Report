@@ -45,9 +45,7 @@ This chapter improved my understanding of Linux hardware management and provided
 
 The first five chapters established a strong foundation in Linux and open-source technologies. They covered the history and philosophy of Linux, software licensing, desktop environments, system applications, and hardware management. Through both theoretical lessons and practical exercises, I gained experience with Linux distributions, explored desktop environments, worked with essential applications, and used terminal commands to inspect and understand system hardware and configuration. These chapters provided the knowledge and practical skills needed for more advanced Linux administration topics.
 
-# Chapter 6: Working with the Linux Command Line
-
-## Summary
+## Chapter 6: Working with the Linux Command Line
 
 This chapter introduced the **Linux command line** and the basic concepts needed to work effectively in a terminal environment.
 
@@ -57,13 +55,13 @@ Another important topic was **shell features**. We learned about command complet
 
 The chapter also introduced **Linux documentation and help systems**. We learned how to use **man pages** and **info pages** to understand commands, search for specific information, and read their documentation.
 
-### *Key Takeaway*
+*Key Takeaway*
 
 This chapter provided a foundation for working with the **Linux command line**, running programs, using shell features, and finding reliable documentation and help when using Linux commands.
 
 ---
 
-# Chapter 7: Linux File System and Directory Structure
+## Chapter 7: Linux File System and Directory Structure
 
 This chapter focused on understanding the **Linux file system** and how files and directories are organized.
 
@@ -79,7 +77,7 @@ This chapter helped me understand how Linux organizes its files and directories 
 
 ---
 
-# Chapter 8: Managing and Analyzing Data
+## Chapter 8: Managing and Analyzing Data
 
 This chapter focused on **storage management and data analysis** in Linux. I learned how to work with different command-line tools for searching, extracting, and processing data.
 
@@ -97,7 +95,7 @@ This chapter improved my understanding of **data management and command-line pro
 
 ---
 
-# Chapter 9: Package Management, Processes, Memory, and Log Files
+## Chapter 9: Package Management, Processes, Memory, and Log Files
 
 This chapter focused on the **working cycle of computer tools and services** in Linux. I learned about installing tools and services, maintaining and managing processes, and checking whether they are working correctly.
 
@@ -115,7 +113,7 @@ This chapter improved my understanding of **Linux system administration** by tea
 
 ---
 
-# Chapter 10: Text Files, File Formats, and Text Editors
+## Chapter 10: Text Files, File Formats, and Text Editors
 
 This chapter focused on **text files and how Linux handles them**. I learned what a text file is and became familiar with the main file formats used in Linux.
 
@@ -131,7 +129,7 @@ This chapter improved my understanding of **text files, file formats, character 
 
 ---
 
-# Conclusion
+## Conclusion
 
 Chapters **6–10** expanded my practical Linux skills by focusing on the command line, file system organization, data processing, package management, system monitoring, and text file editing.
 
