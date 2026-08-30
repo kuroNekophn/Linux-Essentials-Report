@@ -136,3 +136,109 @@ Chapters **6–10** expanded my practical Linux skills by focusing on the comman
 Through hands-on practice in the **Debian terminal**, I learned how to navigate the Linux environment, manage files and packages, monitor system resources, use documentation tools, and work efficiently with text files and command-line utilities.
 
 These chapters strengthened my understanding of **essential Linux administration and everyday terminal usage**.
+
+
+
+---
+
+## Chapter 10: Editing Files and Using Editors
+
+
+This chapter focuses on **editing text files and using text editors in Linux**. I learned what a **text file** is and became familiar with common **file formats** used in Linux systems.
+
+The chapter also covered **character encoding**, including *ASCII* and *Unicode*, and explained how different encoding standards are used to represent characters and text.
+
+Another important topic was working with **popular Linux text editors**, including terminal-based editors. Through hands-on practice, I learned how to create, open, edit, save, and manage text files efficiently.
+
+*Key Takeaway*
+
+This chapter improved my understanding of **text files, character encoding, and Linux text editors**. I also gained practical experience with editing and managing files in both the terminal and graphical environments.
+
+---
+
+## Chapter 11: Shell Scripting
+
+This chapter introduces **Shell Scripting** and explains how scripts can be used to automate repetitive tasks in Linux.
+
+I learned how to create and execute basic **Shell Scripts**, use the *shebang (`#!`)*, and work with **variables** and user input. The chapter also introduced basic programming concepts such as *conditional statements*, *loops*, and simple *functions*.
+
+Another important topic was understanding **script permissions** and making scripts executable. By combining Linux commands inside scripts, it is possible to automate common tasks and improve efficiency when working in the command line.
+
+*Key Takeaway*
+
+This chapter provided an introduction to **Shell Scripting and task automation in Linux**. I learned how scripts can combine commands, variables, conditions, and loops to perform tasks more efficiently.
+
+---
+
+## Chapter 12: Basic Security Tips
+
+
+This chapter focuses on **basic Linux security concepts** and the importance of managing user accounts securely.
+
+I learned about different types of **user accounts**, including *local* and *network accounts*, as well as the purpose of *UID (User ID)* and *GID (Group ID)*. The chapter also explained where user account information and password-related information are stored in the Linux system.
+
+Another important topic was **group accounts** and how they help manage user permissions and access. We also discussed the **root user**, the use of administrative privileges, and important security practices when working with privileged accounts.
+
+*Key Takeaway*
+
+This chapter improved my understanding of **Linux account security, UID, GID, groups, and administrative privileges**. I learned the importance of protecting privileged accounts and following basic security practices when managing Linux systems.
+
+---
+
+## Chapter 13: Creating Users and Groups
+
+
+This chapter focuses on **creating and managing users and groups in Linux**.
+
+I learned why user accounts and groups are important and how they can be used to organize users and manage access to system resources. The chapter also covered **password considerations and best practices** for maintaining secure user accounts.
+
+We explored different methods of creating and managing users, including graphical tools and the **Linux Shell**. Important configuration files such as `/etc/default/useradd`, `/etc/skel`, and `/etc/login.defs` were also introduced.
+
+Finally, I learned how to **create, modify, and delete users and groups** using command-line tools and how group-related information is managed within the Linux system.
+
+*Key Takeaway*
+
+This chapter provided practical knowledge about **user and group management in Linux**. I learned how to create, modify, and manage accounts while understanding the importance of groups and password security.
+
+---
+
+## Chapter 14: Permissions and Ownership
+
+This chapter focuses on **Linux permissions and file ownership**, which are essential for controlling access to files and directories.
+
+I learned about the Linux permission structure and the different types of permissions: *read (`r`)*, *write (`w`)*, and *execute (`x`)*. The chapter also explained the concept of **ownership** and how users and groups are associated with files and directories.
+
+Another important topic was **special permissions**, including the *Sticky Bit*, *SUID (Set User ID)*, and *SGID (Set Group ID)*. We also explored default permissions, the role of *umask*, and methods for changing file and directory ownership.
+
+*Key Takeaway*
+
+This chapter improved my understanding of **Linux permissions, ownership, and access control**. I learned how permissions and ownership help protect system resources and control user access to files and directories.
+
+---
+
+## Chapter 15: Managing Network Connections
+
+
+This chapter focuses on **managing network connections in Linux** and understanding basic networking concepts.
+
+I learned about **network interfaces**, *IP addresses*, *DNS*, *gateways*, and basic network configuration. The chapter also introduced different tools for checking and managing network connections from the command line.
+
+Another important topic was **network connectivity testing and troubleshooting**. Commands and tools such as `ip`, `ping`, and network management utilities can be used to check connection status and identify common network problems.
+
+*Key Takeaway*
+
+This chapter provided a foundation for understanding **Linux networking and network connection management**. I learned how to check network settings, test connectivity, and use basic tools to manage and troubleshoot network connections.
+
+---
+
+## Conclusion
+
+Chapters **10–15** expanded my understanding of several important areas of **Linux system administration**. These chapters covered working with **text files and editors**, creating **Shell Scripts**, applying **basic security practices**, managing **users and groups**, controlling **permissions and ownership**, and managing **network connections**.
+
+Through both theoretical concepts and practical exercises, I gained a better understanding of how Linux systems are managed and secured. I learned how to work efficiently with files, automate repetitive tasks using **Shell Scripting**, manage user access, and control permissions to protect system resources.
+
+These chapters also provided essential knowledge about **network configuration and troubleshooting**, helping me understand how Linux systems communicate and connect to networks.
+
+Overall, the final chapters strengthened my practical skills and provided a solid foundation in **Linux administration, security, automation, access control, and network management**.
+
+---
